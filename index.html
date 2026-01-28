@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablero de Resultados: Oportunidades Educativas</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/exporting.js"></script>
+    <script src="https://code.highcharts.com/modules/accessibility.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Tablero de Resultados: Oportunidades Educativas</h1>
+        <p class="subtitle">Reporte Trimestral de Progreso - Análisis de Metas e Impacto</p>
+    </header>
+
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <span class="kpi-label">Beneficiarios Directos (R1+R2)</span>
+            <span class="kpi-value">1,985</span>
+            <small>Meta: 1,700 (116% cumplimiento)</small>
+        </div>
+        <div class="kpi-card">
+            <span class="kpi-label">Beneficiarios Indirectos</span>
+            <span class="kpi-value">98,476</span>
+            <small>Meta: 6,500 (Impacto Masivo)</small>
+        </div>
+        <div class="kpi-card">
+            <span class="kpi-label">Interés en STEAM</span>
+            <span class="kpi-value">195%</span>
+            <small>Sobre la meta base</small>
+        </div>
+        <div class="kpi-card">
+            <span class="kpi-label">Soporte Emocional</span>
+            <span class="kpi-value">280</span>
+            <small>Casos atendidos (Meta: 200)</small>
+        </div>
+    </div>
+
+    <div class="charts-section">
+        
+        <div id="chartEducation" class="chart-card"></div>
+
+        <div id="chartSupport" class="chart-card"></div>
+        
+        <div id="chartImpact" class="chart-card full-width" style="height: 350px;"></div>
+
+    </div>
+
+    <div class="text-section">
+        
+        <div class="text-card border-warning">
+            <h3>Desafíos y Obstáculos</h3>
+            <ul>
+                <li><strong>Base de Datos Inicial:</strong> La base proporcionada se redujo drásticamente tras la depuración (de 856 a 66 efectivos).</li>
+                <li><strong>Focalización:</strong> Los centros seleccionados tenían baja cantidad de estudiantes perfiladas; se debieron añadir 6 centros más.</li>
+                <li><strong>Compromiso Docente:</strong> Resistencia inicial para impartir cursos extracurriculares sin incentivos tangibles.</li>
+                <li><strong>Contexto Social:</strong> Aumento de inasistencias por trabajos de fin de año y situaciones de vulnerabilidad (embarazos, cuidado de hijos).</li>
+            </ul>
+        </div>
+
+        <div class="text-card border-success">
+            <h3>Próximos Pasos y Estrategia</h3>
+            <ul>
+                <li><strong>Búsqueda Activa:</strong> Estrategia "casa por casa" con apoyo de líderes comunales y ADESCOs.</li>
+                <li><strong>Retención:</strong> Implementación de cuidados para hijos de participantes durante las sesiones formativas.</li>
+                <li><strong>Emprendimiento:</strong> Entrega de Capital Semilla a los 10 mejores proyectos.</li>
+                <li><strong>Expansión R2:</strong> Alianzas con nuevas instituciones y directivos líderes para cursos STEAM.</li>
+                <li><strong>Fortalecimiento:</strong> Talleres de Salvaguardia y entrega de estipendios.</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
